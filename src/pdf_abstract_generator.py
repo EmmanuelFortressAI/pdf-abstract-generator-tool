@@ -13,7 +13,7 @@ class PDFAbstractGenerator:
     def __init__(self):
         self.config = {
             'max_abstract_length': 500,
-            'min_text_length': 100,
+            'min_text_length': 20,  # More reasonable minimum for abstracts
             'quality_threshold': 0.1
         }
 
