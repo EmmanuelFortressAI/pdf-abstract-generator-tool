@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PDF outputs
+pdf_abstracts_*.json
+pdf_abstracts_*.csv
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
